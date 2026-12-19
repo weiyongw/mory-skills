@@ -19,7 +19,7 @@ metadata:
 - 需要更多提示词写法时，用 read_skill_file 读取 `references/prompting.md` 或 `references/sample-prompts.md`。
 - 提示词可以用中文写，图里要出现的文字逐字写明。用用户的语言回复。
 
-## 不在 Mory·墨里 里使用时
+## 不在 Mory·茉莉 里使用时
 
 别的 Agent 里没有 `generate_image` 工具时，可以直接调用唯庸学习站的图片接口。接口需要用户自己的 API 密钥，在 https://ai.weiyong.wang/console?section=keys 创建。密钥放在环境变量里，不要写进文件、提示词或对话。
 
