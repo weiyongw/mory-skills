@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="Mory·茉莉">
+</p>
+
 # Mory·茉莉 创作技能
 
 这里是 Mory·茉莉 的开源创作技能。Mory·茉莉 是一个本地的 Markdown 写作应用，自带写作助手；这些技能随应用一起安装，也可以单独拿去别的 Agent 里用。
