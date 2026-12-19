@@ -1,5 +1,5 @@
-Mory·墨里 创作技能
-Copyright 2026 Mory·墨里
+Mory·茉莉 创作技能
+Copyright 2026 Mory·茉莉
 
 This repository includes text from the following works. Both are licensed under the
 Apache License, Version 2.0; a copy of each work's license is in the skill's folder.
@@ -8,7 +8,7 @@ skills/create-skill/SKILL.md
   Contains the unmodified instructions (SKILL.md body) of Anthropic's skill-creator skill,
   https://github.com/anthropics/skills. Copyright Anthropic, PBC.
   Changes: a note in Chinese was added in front of the original text. It explains how the
-  skill is used in Mory·墨里. The scripts, agents, eval viewer and references of the original
+  skill is used in Mory·茉莉. The scripts, agents, eval viewer and references of the original
   skill are not included.
 
 skills/generate-image/SKILL.md
@@ -17,5 +17,5 @@ skills/generate-image/references/sample-prompts.md
   Contain the unmodified instructions and two reference files of the imagegen skill shipped
   with OpenAI Codex, https://github.com/openai/codex. Copyright OpenAI.
   Changes: a note in Chinese was added in front of the original SKILL.md text. It explains how
-  the skill is used in Mory·墨里 and how to call the image API directly. The scripts and CLI of
+  the skill is used in Mory·茉莉 and how to call the image API directly. The scripts and CLI of
   the original skill are not included.
