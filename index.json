@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "article-outline",
+      "title": "整理文章大纲",
+      "description": "梳理文章结构，列出大纲，并标出还缺的素材。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7f8a7d41abd11c906b16cda3db7ec0e9049a2e2e041857876503e9f5fc6362ae"
+        }
+      ]
+    },
+    {
+      "name": "create-skill",
+      "title": "创建技能",
+      "description": "新建技能、修改和改进已有的自建技能。用户说“做成技能”“以后都这样写”“帮我建一个技能”“改一下这个技能”时使用。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ac188eb922582a4056c55c471cebd0bb3a6fa3d859c87ae8973f6147ce6ed0ba"
+        }
+      ]
+    },
+    {
+      "name": "generate-image",
+      "title": "生成图片",
+      "description": "为文章生成配图、封面、插画或示意图，或者修改已有的图片。用户说“配一张图”“生成封面”“画一张……”“把这张图改成……”时使用。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "df403e3ceed8d4f6858bdb5d634abe389aa5961531c95e98db2f112501b11889"
+        },
+        {
+          "path": "references/prompting.md",
+          "sha256": "b210b051c775860267080941eba968212bf0ac7fce581d75c5dcc217d8293f8b"
+        },
+        {
+          "path": "references/sample-prompts.md",
+          "sha256": "70474177d151855b175c6133de2aae1d90b7f146b0dab50ec830972c47d72183"
+        }
+      ]
+    },
+    {
+      "name": "natural-writing",
+      "title": "去掉 AI 味",
+      "description": "改掉套话、空话和模板化句式，让文字像人写的。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6c6dcc16fb942b788df0bba15fd6dd24fa04cb3f4ac576e482004686ba92e4e4"
+        }
+      ]
+    },
+    {
+      "name": "polish-writing",
+      "title": "润色表达",
+      "description": "保留原意和语气，让文字更简洁通顺。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d7f636bfca1a89fe42bff1de57331110e12a94280cca3a1138f876b28a5a3b21"
+        }
+      ]
+    },
+    {
+      "name": "proofread",
+      "title": "检查错别字和语病",
+      "description": "找出错别字、语病和标点问题，逐条列出修改建议。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "aa5b85008cc741923f75d422ac5d28aecead893dfee7397f0b6b16c40fe0dcb8"
+        }
+      ]
+    },
+    {
+      "name": "title-ideas",
+      "title": "拟几个标题",
+      "description": "从不同角度拟五个标题，说明各自适合的读者。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "43fc228e36da270bc52be878eca087276d62d783aef3daa7520cc220323b2c53"
+        }
+      ]
+    }
+  ]
+}
