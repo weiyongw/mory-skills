@@ -3,6 +3,7 @@
   "skills": [
     {
       "name": "article-outline",
+      "id": "builtin-outline",
       "title": "整理文章大纲",
       "description": "梳理文章结构，列出大纲，并标出还缺的素材。",
       "version": "1.0.0",
@@ -15,6 +16,7 @@
     },
     {
       "name": "create-skill",
+      "id": "builtin-create-skill",
       "title": "创建技能",
       "description": "新建技能、修改和改进已有的自建技能。用户说“做成技能”“以后都这样写”“帮我建一个技能”“改一下这个技能”时使用。",
       "version": "1.0.0",
@@ -31,6 +33,7 @@
     },
     {
       "name": "generate-image",
+      "id": "builtin-image",
       "title": "生成图片",
       "description": "为文章生成配图、封面、插画或示意图，或者修改已有的图片。用户说“配一张图”“生成封面”“画一张……”“把这张图改成……”时使用。",
       "version": "1.0.0",
@@ -55,6 +58,7 @@
     },
     {
       "name": "natural-writing",
+      "id": "builtin-natural",
       "title": "去掉 AI 味",
       "description": "改掉套话、空话和模板化句式，让文字像人写的。",
       "version": "1.0.0",
@@ -67,6 +71,7 @@
     },
     {
       "name": "polish-writing",
+      "id": "builtin-polish",
       "title": "润色表达",
       "description": "保留原意和语气，让文字更简洁通顺。",
       "version": "1.0.0",
@@ -79,6 +84,7 @@
     },
     {
       "name": "proofread",
+      "id": "builtin-proofread",
       "title": "检查错别字和语病",
       "description": "找出错别字、语病和标点问题，逐条列出修改建议。",
       "version": "1.0.0",
@@ -91,6 +97,7 @@
     },
     {
       "name": "title-ideas",
+      "id": "builtin-titles",
       "title": "拟几个标题",
       "description": "从不同角度拟五个标题，说明各自适合的读者。",
       "version": "1.0.0",
