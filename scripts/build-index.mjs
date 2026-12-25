@@ -33,7 +33,8 @@ const skills = readdirSync(skillsDir).sort().map((folder) => {
   const version = field(header, 'version')
   if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error(`${folder}/SKILL.md 的 metadata.version 要写成 1.0.0 这样`)
   return {
-    name, title: field(header, 'title'), description: field(header, 'description'), version,
+    // id 是应用里认这个技能用的，定了就不能改：用户添加和移除了哪些技能是按它记的。
+    name, id: field(header, 'id') || `builtin-${folder}`, title: field(header, 'title'), description: field(header, 'description'), version,
     files: filesOf(dir).map((file) => ({
       path: file,
       // 换行统一成 LF 再算，Windows 和别的系统上得到同一个值。
