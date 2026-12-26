@@ -80,7 +80,7 @@
 
 每个技能的版本号写在 `SKILL.md` 开头的 `metadata.version` 里。`index.json` 列出全部技能、版本和每个文件的 SHA-256，由 `node scripts/build-index.mjs` 生成；改动技能后重新运行它，并提高那个技能的版本号。
 
-`index.sig` 是发布方对 `index.json` 的签名。Mory·茉莉 会定时从这个仓库同步自带技能，只接受签名有效、每个文件的 SHA-256 都对得上的内容。
+`index.sig` 是发布方对 `index.json` 的签名。`catalog.json` 把这两样放在一个文件里（`index` 是 `index.json` 的原文，`sig` 是签名），新版应用只读它：镜像对每个文件单独缓存，放在一起才不会出现目录和签名对不上。三个文件由发布方一起生成，不要手改。Mory·茉莉 会定时从这个仓库同步自带技能，只接受签名有效、每个文件的 SHA-256 都对得上的内容。
 
 ## 许可
 
