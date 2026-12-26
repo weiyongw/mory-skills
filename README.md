@@ -56,6 +56,11 @@
 | 写得好懂 | [`dumbify`](skills/dumbify) | 把讲解类内容写得好懂。引用自 [Artem Novitckii](https://github.com/artemnovitckii/content-skills) 的开源技能，MIT 许可 |
 | 视频标题和封面 | [`titles-and-thumbnails`](skills/titles-and-thumbnails) | 成对设计视频的标题和封面构思。引用自 [Muhammad Yasin](https://github.com/yaxeen/storytelling-skills) 的开源技能，MIT 许可 |
 | 长视频脚本 | [`long-form-youtube`](skills/long-form-youtube) | 写 6 到 25 分钟长视频的提纲和脚本。引用自 [Muhammad Yasin](https://github.com/yaxeen/storytelling-skills) 的开源技能，MIT 许可 |
+| 文章封面 | [`cover-image`](skills/cover-image) | 为文章生成封面图，可选类型、配色、画法、文字、氛围和字体。改编自 [宝玉（Jim Liu）](https://github.com/JimLiu/baoyu-skills) 的开源技能，MIT 许可 |
+| 文章配图 | [`article-illustrator`](skills/article-illustrator) | 找出文章里适合放图的位置，逐张生成并放进对应段落。改编自 [宝玉（Jim Liu）](https://github.com/JimLiu/baoyu-skills) 的开源技能，MIT 许可 |
+| 信息图 | [`infographic`](skills/infographic) | 把内容做成一张信息图，21 种版式和 21 种画风。改编自 [宝玉（Jim Liu）](https://github.com/JimLiu/baoyu-skills) 的开源技能，MIT 许可 |
+| 小红书图片组 | [`xhs-images`](skills/xhs-images) | 把内容拆成一组竖版图文卡片，整组画法一致。改编自 [宝玉（Jim Liu）](https://github.com/JimLiu/baoyu-skills) 的开源技能，MIT 许可 |
+| 营销文案 | [`copywriting`](skills/copywriting) | 写或改首页、落地页、定价页的文案。引用自 [Corey Haines](https://github.com/coreyhaines31/marketingskills) 的开源技能，MIT 许可 |
 
 ### 在 Mory·茉莉 里使用
 
@@ -65,10 +70,11 @@
 
 把需要的技能文件夹复制到那个 Agent 的技能目录。例如 Claude Code 是 `~/.claude/skills/`，复制后目录是 `~/.claude/skills/title-ideas/SKILL.md`。
 
-下面两个技能要注意，其余技能只有文字做法，在任何能读写文章的 Agent 里都能用：
+下面几个技能要注意，其余技能只有文字做法，在任何能读写文章的 Agent 里都能用：
 
 - `generate-image` 在 Mory·茉莉 里用应用自带的 `generate_image` 工具。在别的 Agent 里，照 `SKILL.md` 里「不在 Mory·茉莉 里使用时」一节直接调用唯庸学习站的图片接口，需要你自己的 API 密钥。每张图片都会扣除账号的点数。仓库里没有任何密钥。
 - `create-skill` 用的是 Mory·茉莉 的 `save_skill` 工具，只在 Mory·茉莉 里有用。
+- `cover-image`、`article-illustrator`、`infographic`、`xhs-images` 的流程是按 Mory·茉莉 的 `generate_image` 工具写的，每生成一张图片都会扣除账号的点数。在别的 Agent 里要换成那个 Agent 自己的生图工具。
 
 ### 技能的版本
 
@@ -78,4 +84,4 @@
 
 ## 许可
 
-本仓库自己写的技能以 Apache License 2.0 发布，见 `LICENSE`。部分技能引用了第三方的开源技能，原文按各自的许可（Apache 2.0 或 MIT）使用，许可全文在技能文件夹的 `LICENSE.txt` 里，来源和改动说明见 `NOTICE`。
+本仓库自己写的技能以 Apache License 2.0 发布，见 `LICENSE`。部分技能引用或改编了第三方的开源技能，原文按各自的许可（Apache 2.0 或 MIT）使用，许可全文在技能文件夹的 `LICENSE.txt` 里，来源和改动说明见 `NOTICE`。

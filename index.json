@@ -71,6 +71,143 @@
       ]
     },
     {
+      "name": "article-illustrator",
+      "id": "builtin-article-illustrator",
+      "title": "文章配图",
+      "description": "为文章配图：分析文章结构，找出适合放图的位置，按类型、风格、配色三个方面逐张生成信息图、流程图、对比图、框架图、时间线或场景图，并放进文章对应的段落后面。用户说给文章配图、加几张插图时使用。改编自宝玉（Jim Liu）的开源技能 baoyu-article-illustrator。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "35767356232e6b3a6c13a0ef9d0d8ebf8f0897ed729ba50dd67bd3c62a119ab5"
+        },
+        {
+          "path": "references/palettes/macaron.md",
+          "sha256": "29735369d5a56d0c24652806ff6326d1716a3c8fc8578e03f4cd8d31b80f1060"
+        },
+        {
+          "path": "references/palettes/mono-ink.md",
+          "sha256": "a45b5ba9656c56d44e3b4774cd8454bd68ea8a0ee93defa823906c7b1bb0b055"
+        },
+        {
+          "path": "references/palettes/neon.md",
+          "sha256": "9b2689b9dc7d0d3382f9f0a7a80c25ce7305e1cdb58e5699f2dbb969af4a8349"
+        },
+        {
+          "path": "references/palettes/warm.md",
+          "sha256": "6db979618df3b217ad0f46a4fe897e32bf08c0e3189a3873400b2ffc7175041c"
+        },
+        {
+          "path": "references/prompt-construction.md",
+          "sha256": "4cb80a2d88bee7d8b2af9e28c89c07fb54e56379925774c223c422173f20d6c8"
+        },
+        {
+          "path": "references/style-presets.md",
+          "sha256": "8e48f0f57c9810f8a7312f01f4aa3c64270636269cea893f706355fc326f3996"
+        },
+        {
+          "path": "references/styles/blueprint.md",
+          "sha256": "4836bdd8c4fcb17694b3010fd21c091e0b2234dca2aafe0ac5fd046d5fb24f67"
+        },
+        {
+          "path": "references/styles/chalkboard.md",
+          "sha256": "242f11f226016b388c4d69f1c950fff78a0462ebe47109150b8cfde53b793366"
+        },
+        {
+          "path": "references/styles/editorial.md",
+          "sha256": "ca096334d70ff7b96ab32ec7796e0c49d60eba1fdb934249559976c33daef008"
+        },
+        {
+          "path": "references/styles/elegant.md",
+          "sha256": "8bc8ad9a290646f806e2447af513f9c4df76befae6aa3ad777b02bb514b92cfc"
+        },
+        {
+          "path": "references/styles/fantasy-animation.md",
+          "sha256": "5bc59a1780be6682a21d211b9b4289056c7f44aeba8016560bd2ef7ddb454e3d"
+        },
+        {
+          "path": "references/styles/flat-doodle.md",
+          "sha256": "094beb61d541c2b2afc73a1162a1f4962e8ef6c4caa03f67c09c2f8637b52e24"
+        },
+        {
+          "path": "references/styles/flat.md",
+          "sha256": "999afbadd7a32138e6036ee13f23da9f199e82deca351dfec2f29ed9abced28c"
+        },
+        {
+          "path": "references/styles/ink-notes.md",
+          "sha256": "5fcb449e9343271498c23642618ebc6b4df1029c3356f42c78abb1c9fd7128a1"
+        },
+        {
+          "path": "references/styles/intuition-machine.md",
+          "sha256": "7009797b135ef1d9752b81d9bf71d4035039207602edb18b74f8c6bd82413201"
+        },
+        {
+          "path": "references/styles/minimal.md",
+          "sha256": "9f45c7852e8b053e1083737a3ca79b175556121951792f814b47f9c596be6e1a"
+        },
+        {
+          "path": "references/styles/nature.md",
+          "sha256": "44302deb399cdd5856439b493ffb74925866f238c8bc6379094cab93b05ed631"
+        },
+        {
+          "path": "references/styles/notion.md",
+          "sha256": "52efbd2587c46104e2b47bf2e259a3a1bb8546ad5ed15b274a374d9af1a5b314"
+        },
+        {
+          "path": "references/styles/pixel-art.md",
+          "sha256": "3c6a7ce22957179e3a344c4ec8085793951ba2dbab59d8315fe1b5af24a19246"
+        },
+        {
+          "path": "references/styles/playful.md",
+          "sha256": "ea58b9791b4babd3eaeb2d7285fec44ad7e58d3416ec415e564d7207d00d0940"
+        },
+        {
+          "path": "references/styles/retro.md",
+          "sha256": "6f69883852c693f314f0f1dd3ab1f025aaf4bd4c6f0708dbeeaa74fe0c9066d7"
+        },
+        {
+          "path": "references/styles/scientific.md",
+          "sha256": "0d360a3ab10df6d6dd47c9cee76fa18e3a57fd805d52df84e0b7e24ce315befa"
+        },
+        {
+          "path": "references/styles/screen-print.md",
+          "sha256": "52faa0188b7beb71d118d6ef4e936891e615d02eadada8ccf8b79665f605a9f2"
+        },
+        {
+          "path": "references/styles/sketch-notes.md",
+          "sha256": "a947e797341ad6aba1871ea1b80ab49957b3409648da9797fb1ecd7e71176c7a"
+        },
+        {
+          "path": "references/styles/sketch.md",
+          "sha256": "e74cc5696fbeb7e52be9cf126784c4a8e58787a5810e3b84f2972cdc69689aae"
+        },
+        {
+          "path": "references/styles/vector-illustration.md",
+          "sha256": "9b28324319a29f82480401e092d513f9b212571d283bc43c6a8d029f829ed027"
+        },
+        {
+          "path": "references/styles/vintage.md",
+          "sha256": "b10f965bcdd7951927614a958159d1081aba3f841c97096c704f8ab2431642a6"
+        },
+        {
+          "path": "references/styles/warm.md",
+          "sha256": "bebcacbf585b7dd47939a58923a09708aec708afdd88b0c372efe3c1fe461394"
+        },
+        {
+          "path": "references/styles/watercolor.md",
+          "sha256": "d66b08079ea4d99d80691fe2a0aef6075ad58ec7adcc1f8976d7ac0249804cb4"
+        },
+        {
+          "path": "references/styles.md",
+          "sha256": "9dab264a9d5a52c503432107d9d6c851480a0abb8b095d442c2838c8e357f4aa"
+        }
+      ]
+    },
+    {
       "name": "article-outline",
       "id": "builtin-outline",
       "title": "整理文章大纲",
@@ -80,6 +217,156 @@
         {
           "path": "SKILL.md",
           "sha256": "7f8a7d41abd11c906b16cda3db7ec0e9049a2e2e041857876503e9f5fc6362ae"
+        }
+      ]
+    },
+    {
+      "name": "copywriting",
+      "id": "builtin-copywriting",
+      "title": "营销文案",
+      "description": "写或改营销文案：首页、落地页、定价页、功能页、关于页的标题、副标题、卖点和行动按钮文字。用户说写落地页文案、改首页文案、写卖点、写按钮文字时使用。引用自 Corey Haines 的开源技能 copywriting。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "f2b6b8835aacb4951dde6128951d4366298fc5d4ab7d9e336af3bd61e178d3ac"
+        },
+        {
+          "path": "references/ai-tells.md",
+          "sha256": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903"
+        },
+        {
+          "path": "references/copy-frameworks.md",
+          "sha256": "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf"
+        },
+        {
+          "path": "references/natural-transitions.md",
+          "sha256": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683"
+        }
+      ]
+    },
+    {
+      "name": "cover-image",
+      "id": "builtin-cover-image",
+      "title": "文章封面",
+      "description": "为文章生成封面图：从类型、配色、画法、文字、氛围、字体六个方面定风格，支持公众号头条封面、横图、方图和竖图。用户说做封面、生成封面图、换个封面时使用。改编自宝玉（Jim Liu）的开源技能 baoyu-cover-image。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "cc53e9eb938657de0c6f1fe94db3daf2502cf3e777f2b42818e8666490c7bd97"
+        },
+        {
+          "path": "references/auto-selection.md",
+          "sha256": "c15c3434c30f6e47bbfb78a983f1cd96f525234280b547dcc7ffa87a2a81c400"
+        },
+        {
+          "path": "references/compatibility.md",
+          "sha256": "6c2f5ac24a6ce91f1a6508e5bbeb99cbade38f9397b174d7c8660abb587634ab"
+        },
+        {
+          "path": "references/dimensions/font.md",
+          "sha256": "7c586f22671f47b008ce72c332c251112afe94523d7e47a3e80857d9429d9058"
+        },
+        {
+          "path": "references/dimensions/mood.md",
+          "sha256": "e64f0bd0324f1029046fcd1ab5bceae080c7298c2c4be98c27a5753067abfbc1"
+        },
+        {
+          "path": "references/dimensions/text.md",
+          "sha256": "05fdea09afa2453eafc6715216e42d59528b935cfa72271861de9986ffccf10b"
+        },
+        {
+          "path": "references/palettes/cool.md",
+          "sha256": "51454e56fc2ce07e5122bd8ecb9f58b6dc82cc423e19d2aeaba0a604e6bcda08"
+        },
+        {
+          "path": "references/palettes/dark.md",
+          "sha256": "51e887eb17897c71e2b6ceed85e96543c11e7c4d26aaa7cd04304b1b961bcb4f"
+        },
+        {
+          "path": "references/palettes/duotone.md",
+          "sha256": "5ce4cfcaeadedb0a32ae62c41a4c684f315e28cbc1cce4465a230b92a52b037c"
+        },
+        {
+          "path": "references/palettes/earth.md",
+          "sha256": "9b9fa379d537f379f425ca6af8a1be3284cf78dc51b931b02f531e0d0d8150b4"
+        },
+        {
+          "path": "references/palettes/elegant.md",
+          "sha256": "4f50232d1174597a4168b4bdd7fce48b8d65851a6a8ed0b10735f7d87bbf1256"
+        },
+        {
+          "path": "references/palettes/macaron.md",
+          "sha256": "23022d4aae936a3da1a495b1a4c5dccef7085e6e00e1747291bbe7cb4a71701d"
+        },
+        {
+          "path": "references/palettes/mono.md",
+          "sha256": "16823b0d882ec3e6e87cc0236429ca5a33faa282e5ebea377344a707914d7e59"
+        },
+        {
+          "path": "references/palettes/pastel.md",
+          "sha256": "14fc4e0e416c957980d4ee7cee3c97a956b82723b8303d946791e654fa7edf39"
+        },
+        {
+          "path": "references/palettes/retro.md",
+          "sha256": "da56ffe48a5f31b3b70f9cef7bb406da99c9d1d733fddcd6dd762bea5cb09132"
+        },
+        {
+          "path": "references/palettes/vivid.md",
+          "sha256": "7a459d73c3aef3006729d8b9438be2832e73b89455fc77e9f03f5a58442e7e8c"
+        },
+        {
+          "path": "references/palettes/warm.md",
+          "sha256": "a9bbcd59baa5a1c5a8bc201804c902805cb4f993cfcc174b2e02596c13d2092b"
+        },
+        {
+          "path": "references/renderings/chalk.md",
+          "sha256": "3ecd1eda4a76405c1d69c97fe6ba7d2aa61910f85b0032be434c50c8501f7eab"
+        },
+        {
+          "path": "references/renderings/digital.md",
+          "sha256": "ad24896fd8bf37cffb43fcb05c176283df01fad11b6f58b1959b1ef797d4e51f"
+        },
+        {
+          "path": "references/renderings/flat-vector.md",
+          "sha256": "c7806bde5cd8b3ecd7d81b7f7e30d13ca90eba83e7ca5fa716689e383c61fc34"
+        },
+        {
+          "path": "references/renderings/hand-drawn.md",
+          "sha256": "36750c1139b68724896ca3729a7386be138c525665956cd0cdff41827fd95603"
+        },
+        {
+          "path": "references/renderings/painterly.md",
+          "sha256": "28be96451ea70d4727ec2a9b145f923dc5dfc02eddd51b817f352bb2b2e0f840"
+        },
+        {
+          "path": "references/renderings/pixel.md",
+          "sha256": "2ee8b1f8240abb9f3755b8594ef7237c3270b8767a87c357a81008e5999cf484"
+        },
+        {
+          "path": "references/renderings/screen-print.md",
+          "sha256": "da04e3ff84a70c065df0e8fb9024abf6de3796a1151f268827b4f40b0800c1ec"
+        },
+        {
+          "path": "references/style-presets.md",
+          "sha256": "d2cce0e9d0c061e9f591c753a3d1f4881e18e3620f30bd64d950e7dbdffa4e1c"
+        },
+        {
+          "path": "references/types.md",
+          "sha256": "21d19366eeee7b3157c806d631ea3633c451b9ad39c66c8bb285917d0503cb32"
+        },
+        {
+          "path": "references/visual-elements.md",
+          "sha256": "664df88d191175a98a2a78d4f4e2c25a5f141a8cd8553fd5ac7feeb751eff315"
         }
       ]
     },
@@ -139,6 +426,199 @@
         {
           "path": "references/sample-prompts.md",
           "sha256": "70474177d151855b175c6133de2aae1d90b7f146b0dab50ec830972c47d72183"
+        }
+      ]
+    },
+    {
+      "name": "infographic",
+      "id": "builtin-infographic",
+      "title": "信息图",
+      "description": "把一篇文章或一段内容做成一张信息图：从 21 种版式和 21 种画风里选组合，原样保留内容里的数字和术语。用户说做信息图、可视化总结、一图看懂、高密度信息大图时使用。改编自宝玉（Jim Liu）的开源技能 baoyu-infographic。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c34e287f0457cf1716b65f195f4d4919e08dda3f2f584102233d7b84fe388f30"
+        },
+        {
+          "path": "references/analysis-framework.md",
+          "sha256": "b94224f3fd8089318429ec5692b19655a74da1de3b986882b670b64d9b5a82d9"
+        },
+        {
+          "path": "references/layouts/bento-grid.md",
+          "sha256": "b8dfb690b90d935483c5bfcfbd1476f31b392990fe81b1b67ad571008f6e6e99"
+        },
+        {
+          "path": "references/layouts/binary-comparison.md",
+          "sha256": "6740c77e89b4cd120e2da9c96feb447fb707e40ef42ee1774794337c8079c8ee"
+        },
+        {
+          "path": "references/layouts/bridge.md",
+          "sha256": "ead9bd74c76c6de214e0fcee0b6bb756764b10f67ccaba52b591d05136bc7e1d"
+        },
+        {
+          "path": "references/layouts/circular-flow.md",
+          "sha256": "96c560cdf274e62cebecdd864e7d7a18ce44863c78cbda3ff62f48233839e859"
+        },
+        {
+          "path": "references/layouts/comic-strip.md",
+          "sha256": "3ed52755443e435304cb28925da1f7465bd6186aac2ac125d9336c8e0afed028"
+        },
+        {
+          "path": "references/layouts/comparison-matrix.md",
+          "sha256": "77bfeb08fd66287e11db575582262f80a6c8471c5dfa6b9508e3c48e567ae14e"
+        },
+        {
+          "path": "references/layouts/dashboard.md",
+          "sha256": "045514ab6f196ff0ab2c7ead9755e955eff582c5cdedc163eb0a4b18aebee2b6"
+        },
+        {
+          "path": "references/layouts/dense-modules.md",
+          "sha256": "c74d72f4daeb9b41b983f92052fab9b4b6dd28c07651b1be7023d07c20d2482e"
+        },
+        {
+          "path": "references/layouts/funnel.md",
+          "sha256": "e505f04f334d8da00607972b19b23f9a2e24b6c2cff8cdb8fbe6baa0698c7286"
+        },
+        {
+          "path": "references/layouts/hierarchical-layers.md",
+          "sha256": "5fdacc7c543788a32d9e73b4cc26465e54adec498dd4975cdcff85ca2f2d1da9"
+        },
+        {
+          "path": "references/layouts/hub-spoke.md",
+          "sha256": "d79526313a7f6550e5586652d871dee3b958c2ea400242a9a9c3f2bccf4b57a5"
+        },
+        {
+          "path": "references/layouts/iceberg.md",
+          "sha256": "26a21caf9a3d8dd4172565953f2cd060bca0b3ab2afd82f54828dc7542f5e9e3"
+        },
+        {
+          "path": "references/layouts/isometric-map.md",
+          "sha256": "ec0be8d54e5a8db5182696c637fd8769f9b9a6c7f4f190ca9f6f4ea7fc00732a"
+        },
+        {
+          "path": "references/layouts/jigsaw.md",
+          "sha256": "1b5566cdf0981677bf79437a6c5877749a7ecc22fcf1cccc1bee864c9d865e75"
+        },
+        {
+          "path": "references/layouts/linear-progression.md",
+          "sha256": "65dea6f3fc3c131c7d3fc32050e541b3f60e5896699adc0e8624d1c5cc469757"
+        },
+        {
+          "path": "references/layouts/periodic-table.md",
+          "sha256": "8fa5c1823092eecd84e88cf8a3f9547e5ce7389dfeec4fd87b6277154f33f858"
+        },
+        {
+          "path": "references/layouts/story-mountain.md",
+          "sha256": "251491e38320301caa0e2c29c4d7c73f910f598c8a00f924eb7e58a70cc7f2e8"
+        },
+        {
+          "path": "references/layouts/structural-breakdown.md",
+          "sha256": "eff60da27c0603113a283488824312e1078140872ff204935bf2c3cfe712c1fc"
+        },
+        {
+          "path": "references/layouts/tree-branching.md",
+          "sha256": "f493c76aa8d5ace6b5cf96a8ca2480f1131ee2ad41d335fdcb82f3ab83d928fc"
+        },
+        {
+          "path": "references/layouts/venn-diagram.md",
+          "sha256": "c0babb164e540dcdc83f9006835024d04e3e2782665ceac4742e59b02a0cfd48"
+        },
+        {
+          "path": "references/layouts/winding-roadmap.md",
+          "sha256": "52dc70d953e795696a71a4331b951cc428283016d8a01e0ffcf9f1d79eb6e4f4"
+        },
+        {
+          "path": "references/structured-content-template.md",
+          "sha256": "6ccf3749dc6786c7457bfef171a357dedf0dd4d0218ee0eeaa01a6f1349f0677"
+        },
+        {
+          "path": "references/styles/aged-academia.md",
+          "sha256": "596be4263818615dc491531bb326370a276c3995d13b27a7d3222da7ab8fffd3"
+        },
+        {
+          "path": "references/styles/bold-graphic.md",
+          "sha256": "d7262e681a5d8ca93aea397dbd4f00925724af9d20909adef877f5f117e2dabd"
+        },
+        {
+          "path": "references/styles/chalkboard.md",
+          "sha256": "d903ffb1bd67b7f05972acbf82fec2305d93c149f458ad434097e4b18ff94df5"
+        },
+        {
+          "path": "references/styles/claymation.md",
+          "sha256": "c55e726c0d1156f2715107dd3b3d3c60af385b48db33b6121cb569494aa59644"
+        },
+        {
+          "path": "references/styles/corporate-memphis.md",
+          "sha256": "156e6e27009fdc3305e97ef242cb1a45fac65a054f73cd62718ce99bf5171ebf"
+        },
+        {
+          "path": "references/styles/craft-handmade.md",
+          "sha256": "91740549239ab391d18532c83317a137c68cb11ab33ea154130db68a791288c0"
+        },
+        {
+          "path": "references/styles/cyberpunk-neon.md",
+          "sha256": "68fdaa033dbece53c5e788972ab47fc548df621f23c1ab408c7c633b457f6491"
+        },
+        {
+          "path": "references/styles/hand-drawn-edu.md",
+          "sha256": "f08c3abbdde1b63a8ff8e5a6d82024d2bf961fcff42c032510cf8dd0194e48b8"
+        },
+        {
+          "path": "references/styles/ikea-manual.md",
+          "sha256": "64816d33fd9fb5c22024d2db48f9e4ca7ca38c64cfad1d020880c7f32ccd5690"
+        },
+        {
+          "path": "references/styles/kawaii.md",
+          "sha256": "d88bf32f4257c13ee68b6b13e7af733aa67b4eedce14e50182a791272f389f3a"
+        },
+        {
+          "path": "references/styles/knolling.md",
+          "sha256": "59302d093c12766b1924e659c406429cc2543055ddf791f0d42760a1b2eaafbd"
+        },
+        {
+          "path": "references/styles/morandi-journal.md",
+          "sha256": "13d230f40671f05d80c6e8b134e426da1c7f5a463d354ab241ca0f1ee30fec0d"
+        },
+        {
+          "path": "references/styles/origami.md",
+          "sha256": "58f51438267c1499591d272bd7e434283565799889a4b0c75debf2329f2b919b"
+        },
+        {
+          "path": "references/styles/pixel-art.md",
+          "sha256": "1a1dffbccf818e77fd8b16f7a5872e245a934db77ce2aa2a5b6348268bb2f5f3"
+        },
+        {
+          "path": "references/styles/pop-laboratory.md",
+          "sha256": "c920d07989697c46aa3482fe2b2f4c6387ab803e3f19ca11206a35a2ac7b7ff9"
+        },
+        {
+          "path": "references/styles/retro-pop-grid.md",
+          "sha256": "d59faa1639c15a6624c51746d9725de50a40c448dbbeba8faf6eb00ac3468023"
+        },
+        {
+          "path": "references/styles/retro-popup-pop.md",
+          "sha256": "cf040315e78c0a4a46069f902653062470b7d1fc17f1feafa4073df646ce9ab1"
+        },
+        {
+          "path": "references/styles/storybook-watercolor.md",
+          "sha256": "d7067bc69f56f3fad42e3f2671c86317c36962f38fd69a181f9d606d6fd54f88"
+        },
+        {
+          "path": "references/styles/subway-map.md",
+          "sha256": "a122e7f9f5b990f804b717d6e696f916922ff61227e72bfe5e540fd51c66d359"
+        },
+        {
+          "path": "references/styles/technical-schematic.md",
+          "sha256": "2b21ce445c6a2b1ef280c2d7b4cb8e87e2f6e720f85cb68a8ba40a5c2d73a12d"
+        },
+        {
+          "path": "references/styles/ui-wireframe.md",
+          "sha256": "9a27502ab6bba76ad042cfa08834053f9e563c76cc8ffb46456cd3db2a6523a3"
         }
       ]
     },
@@ -296,6 +776,115 @@
         {
           "path": "SKILL.md",
           "sha256": "fb285cbca886d740e4e9193f75245b80755107efd6f112a53df1b7dd6e9e0278"
+        }
+      ]
+    },
+    {
+      "name": "xhs-images",
+      "id": "builtin-xhs-images",
+      "title": "小红书图片组",
+      "description": "把一篇内容拆成一组 2 到 10 张的竖版图文卡片：封面、内容页、结尾页，12 种画风、8 种版式、3 套配色，整组保持同一种画法。用户说做小红书图片、小红书图文、图片卡片、小绿书、微信贴图时使用。改编自宝玉（Jim Liu）的开源技能 baoyu-xhs-images。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ea8b0fe501e29642b6eabec652d8ade2e109ef18521a707fbb4a2b9de494af6e"
+        },
+        {
+          "path": "references/elements/canvas.md",
+          "sha256": "4af085d36797c2943b59d7747fbf1d3c2c18102995fcd67b9a5a853e5b9f04d7"
+        },
+        {
+          "path": "references/elements/decorations.md",
+          "sha256": "f85ba1914a9113f0ec81f920a7cf39307ba322b1458d3eda786c6c29d3c42efb"
+        },
+        {
+          "path": "references/elements/image-effects.md",
+          "sha256": "27833f3c7415f152dd50578a7ce7e2b0bcce98afe216e9967b993a1e04da9174"
+        },
+        {
+          "path": "references/elements/typography.md",
+          "sha256": "7b7fd06c6efd635ba017a1495f73b094b1abdf4a7d9635b35f964f596b60b3d2"
+        },
+        {
+          "path": "references/palettes/macaron.md",
+          "sha256": "726a80ff95d041e3e6e2e7004d809dd022255dbc5afeb686d20d45a558ee2160"
+        },
+        {
+          "path": "references/palettes/neon.md",
+          "sha256": "4f2a16b75f10043bcec3d5f224e63d9aa77811dbb0b991cb3c13b0958006b3fc"
+        },
+        {
+          "path": "references/palettes/warm.md",
+          "sha256": "67fb83fa04ddad24538d6ae4a30f63269b40a52da546b286aa9abf1c7d443045"
+        },
+        {
+          "path": "references/presets/bold.md",
+          "sha256": "90a90e0f1d1da54c2725052fc7a9f4a4be35ee0c8e7b15c44aed280012409596"
+        },
+        {
+          "path": "references/presets/chalkboard.md",
+          "sha256": "267859fa9aee5f58a959c683ba2bca503cd91394cf9d2daefa6a57ab4f1ad6ca"
+        },
+        {
+          "path": "references/presets/cute.md",
+          "sha256": "1a561208c3a5118af9409060840f9fbda00cd525a56c6dc246b1151f1ba9d896"
+        },
+        {
+          "path": "references/presets/fresh.md",
+          "sha256": "13d48276abf8d489f8fdc9dd07a6f2a8603e37d66193fe0a955af1e26c66de5f"
+        },
+        {
+          "path": "references/presets/minimal.md",
+          "sha256": "9213d97718596a601ca74fda7b0ebc4cebaa87bf1581a089adabb7cd871f02f0"
+        },
+        {
+          "path": "references/presets/notion.md",
+          "sha256": "83a83078d76567677827d647e8516bde48ff8efa30aaa61a8a45db970d83798e"
+        },
+        {
+          "path": "references/presets/pop.md",
+          "sha256": "1e33d6e49e810f24e6958f883ec918a7f37de995d717b087bd29b411264edae8"
+        },
+        {
+          "path": "references/presets/retro.md",
+          "sha256": "7c10c253ed0230356fd2ce2679e2c6fc973e995c568348a976491df560b5e817"
+        },
+        {
+          "path": "references/presets/screen-print.md",
+          "sha256": "1ae6a570e16aa2cf7720525660c4d14f7dcef9c4da2a638dc216352189c25a91"
+        },
+        {
+          "path": "references/presets/sketch-notes.md",
+          "sha256": "b9577eb6053ebd381e287adf889988ecacdfec2727512cf73bd2754fcf29dd01"
+        },
+        {
+          "path": "references/presets/study-notes.md",
+          "sha256": "777e50d3c7be5be0d3a70350abb76fe19e147f44d3c5b54e329c1efb0fd627e0"
+        },
+        {
+          "path": "references/presets/warm.md",
+          "sha256": "e8f7499c1873f85e71a4ae25a0fa8988f2698e80e8d8cfc3d72b083526def0ef"
+        },
+        {
+          "path": "references/style-layout-matrix.md",
+          "sha256": "285a6e14ad8aa4cda90e962de360743aa44affe3d86821328e8aa1a3c3307bad"
+        },
+        {
+          "path": "references/style-presets.md",
+          "sha256": "a27274cd87c1e72ffe82bda9406b74c70abf0dbfbcbb7ff741a3d33d2769ced6"
+        },
+        {
+          "path": "references/workflows/analysis-framework.md",
+          "sha256": "c06a57e69b917f8f5c4563da61b0aedb11cfbc6a68b2c599407128d13a014432"
+        },
+        {
+          "path": "references/workflows/outline-template.md",
+          "sha256": "ad140ce299bf611d074a67cab4bc0e82f350b21d4c9b7d880605926b3ad6a020"
         }
       ]
     }
