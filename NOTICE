@@ -1,8 +1,10 @@
 Mory·茉莉 创作技能
 Copyright 2026 Mory·茉莉
 
-This repository includes text from the following works. Both are licensed under the
-Apache License, Version 2.0; a copy of each work's license is in the skill's folder.
+This repository includes text from the following works. A copy of each work's license is in
+the skill's folder (LICENSE.txt).
+
+Licensed under the Apache License, Version 2.0:
 
 skills/create-skill/SKILL.md
   Contains the unmodified instructions (SKILL.md body) of Anthropic's skill-creator skill,
@@ -19,3 +21,62 @@ skills/generate-image/references/sample-prompts.md
   Changes: a note in Chinese was added in front of the original SKILL.md text. It explains how
   the skill is used in Mory·茉莉 and how to call the image API directly. The scripts and CLI of
   the original skill are not included.
+
+Licensed under the MIT License:
+
+skills/khazix-writer/SKILL.md
+skills/khazix-writer/references/content_methodology.md
+skills/khazix-writer/references/quality-check.md
+skills/khazix-writer/references/style_examples.md
+  Contain the unmodified instructions and reference files of the khazix-writer
+  skill from https://github.com/KKKKhazix/khazix-skills at commit d7d6b2b20e63.
+  Copyright (c) 2026 数字生命卡兹克.
+  Changes: the front matter (name, description, metadata) was rewritten for Mory·茉莉, and a
+  note in Chinese was added in front of the original SKILL.md text. It names the source and
+  explains how the skill is used in Mory·茉莉. Other skills, scripts and files of the original
+  repository are not included.
+
+skills/viral-hooks/SKILL.md
+skills/storytelling/SKILL.md
+skills/dumbify/SKILL.md
+  Contain the unmodified instructions of the viral-hooks, storytelling, dumbify
+  skills from https://github.com/artemnovitckii/content-skills at commit 1c6e909c975b.
+  Copyright (c) 2026 Artem Novitckii.
+  Changes: the front matter (name, description, metadata) was rewritten for Mory·茉莉, and a
+  note in Chinese was added in front of the original SKILL.md text. It names the source and
+  explains how the skill is used in Mory·茉莉. Other skills, scripts and files of the original
+  repository are not included.
+
+skills/titles-and-thumbnails/SKILL.md
+skills/titles-and-thumbnails/patterns.md
+skills/long-form-youtube/SKILL.md
+skills/long-form-youtube/patterns.md
+  Contain the unmodified instructions and reference files of the titles-and-thumbnails, long-form-youtube
+  skills from https://github.com/yaxeen/storytelling-skills at commit 24ef3c1e3d7f.
+  Copyright (c) 2026 Muhammad Yasin.
+  Changes: the front matter (name, description, metadata) was rewritten for Mory·茉莉, and a
+  note in Chinese was added in front of the original SKILL.md text. It names the source and
+  explains how the skill is used in Mory·茉莉. Other skills, scripts and files of the original
+  repository are not included.
+
+skills/anti-vibe-writing/SKILL.md
+skills/anti-vibe-writing/assets/final-pass-checklist.md
+skills/anti-vibe-writing/assets/host-profile-template.md
+skills/anti-vibe-writing/assets/rewrite-prompt-template.md
+skills/anti-vibe-writing/assets/style-extraction-prompt.md
+skills/anti-vibe-writing/references/before-after-benchmarks.md
+skills/anti-vibe-writing/references/chinese-before-after.md
+skills/anti-vibe-writing/references/chinese-patterns-to-remove.md
+skills/anti-vibe-writing/references/common-problems-and-fixes.md
+skills/anti-vibe-writing/references/human-passes.md
+skills/anti-vibe-writing/references/human-texture.md
+skills/anti-vibe-writing/references/learning-mode.md
+skills/anti-vibe-writing/references/patterns-to-remove.md
+skills/anti-vibe-writing/references/scenario-presets.md
+  Contain the unmodified instructions and reference files of the anti-vibe-writing
+  skill from https://github.com/weijt606/anti-vibe-writing at commit 4e719c33f482.
+  Copyright (c) 2026 weijt606.
+  Changes: the front matter (name, description, metadata) was rewritten for Mory·茉莉, and a
+  note in Chinese was added in front of the original SKILL.md text. It names the source and
+  explains how the skill is used in Mory·茉莉. Other skills, scripts and files of the original
+  repository are not included.
