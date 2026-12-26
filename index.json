@@ -2,6 +2,75 @@
   "version": 1,
   "skills": [
     {
+      "name": "anti-vibe-writing",
+      "id": "builtin-anti-vibe-writing",
+      "title": "去 AI 味（完整版）",
+      "description": "给 AI 写的稿子做完整的去 AI 味终稿处理，中英文都适用，可按推特、微博、公众号、播客、报告等场景调整，也可以从用户的样本里学习文风。引用自 weijt606 的开源技能 anti-vibe-writing。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "67eab0f9ded4bcf223d93cb0a19f51a4fe9307ea246b6a5fb1a7b7fc8f051c96"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "62d47c5669c954999843ea2212a5f7e525db6e3e23e0d5381ca42347eeb935f1"
+        },
+        {
+          "path": "assets/final-pass-checklist.md",
+          "sha256": "8b7bfa2ada1d978daf92bc60b7531c8265e718242e3da77c06e92b0566003132"
+        },
+        {
+          "path": "assets/host-profile-template.md",
+          "sha256": "16c5c6e701ca71fd8502b87b48d206f38b306c1435954ea9874fb16836ace03a"
+        },
+        {
+          "path": "assets/rewrite-prompt-template.md",
+          "sha256": "c246d713673bc5a52a804b45a66574b7c78787cc29e01abf10600754f4607cf0"
+        },
+        {
+          "path": "assets/style-extraction-prompt.md",
+          "sha256": "7172422f4a7cb636b02c7452fb9dbfc6d24a92f64a495e35adb768e6903b1c7b"
+        },
+        {
+          "path": "references/before-after-benchmarks.md",
+          "sha256": "d19224bd2de61625ffd3139d6968996004229c38ed16feee135fed79c78b1c58"
+        },
+        {
+          "path": "references/chinese-before-after.md",
+          "sha256": "d9e476a3160711e47935968e7ac93f587c8833c6578b2a0c94b52f598f602440"
+        },
+        {
+          "path": "references/chinese-patterns-to-remove.md",
+          "sha256": "5833024ae0ea45d8a6695924ba10e8122be56bdd5e63d27161fe0ae0052b0a36"
+        },
+        {
+          "path": "references/common-problems-and-fixes.md",
+          "sha256": "a7dbe9ed243fc9884bceb290bce39500ddef02191c853f8f989e6e89b6dc11c1"
+        },
+        {
+          "path": "references/human-passes.md",
+          "sha256": "e64e3beae18d8c2b21b2cb66ff7152dc1479af59ccb5ba418008f44af99f0734"
+        },
+        {
+          "path": "references/human-texture.md",
+          "sha256": "bc476d25455475b22d41e075ffd2681c0f5cfb15013ec5529c72a63a3ca29d5f"
+        },
+        {
+          "path": "references/learning-mode.md",
+          "sha256": "13c37245fda428804c20ed20089847600a8fc9cebb61e5dd2c9d24680c1a0440"
+        },
+        {
+          "path": "references/patterns-to-remove.md",
+          "sha256": "c6731cce19254c0d17475b7b522180ac96e9c38e3b1fbeb5706b172c50394201"
+        },
+        {
+          "path": "references/scenario-presets.md",
+          "sha256": "2ce4d9d730a5eaaf4e941c4e6074ed0132dfa035b7cf9c6022efec41cee6c0cf"
+        }
+      ]
+    },
+    {
       "name": "article-outline",
       "id": "builtin-outline",
       "title": "整理文章大纲",
@@ -32,6 +101,23 @@
       ]
     },
     {
+      "name": "dumbify",
+      "id": "builtin-dumbify",
+      "title": "写得好懂",
+      "description": "把讲解类内容写得好懂：降低阅读难度，去掉术语和绕口的句子，不降低观点的深度。稿子太密、太专业、读着费劲时使用。引用自 Artem Novitckii 的开源技能 dumbify。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7d8a23dbadd2beabacaf635b6eceac1d91a367c93ecf499fb762d8ba9cad4845"
+        }
+      ]
+    },
+    {
       "name": "generate-image",
       "id": "builtin-image",
       "title": "生成图片",
@@ -53,6 +139,56 @@
         {
           "path": "references/sample-prompts.md",
           "sha256": "70474177d151855b175c6133de2aae1d90b7f146b0dab50ec830972c47d72183"
+        }
+      ]
+    },
+    {
+      "name": "khazix-writer",
+      "id": "builtin-khazix-writer",
+      "title": "卡兹克公众号长文",
+      "description": "用数字生命卡兹克的文风写公众号长文。用户给出素材、选题或提纲，要出稿、续写、扩写成公众号文章时使用。引用自数字生命卡兹克的开源技能 khazix-writer。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "5f4453517517030984562f571bf4227cff34ed3d016881205e133a2ac269a502"
+        },
+        {
+          "path": "references/content_methodology.md",
+          "sha256": "e9d12c563c04a8795cb1513b222c275df0ecfbc885149d02da2bc817a10bdcd2"
+        },
+        {
+          "path": "references/quality-check.md",
+          "sha256": "c229aae08f8632a35073918766758e20fca23345a7a881339a1ac4be1ee7c9ac"
+        },
+        {
+          "path": "references/style_examples.md",
+          "sha256": "3d5bd5f7215ca03efceb29e30797bf175d88ba7a4e623ecc427e0d3871021ece"
+        }
+      ]
+    },
+    {
+      "name": "long-form-youtube",
+      "id": "builtin-long-form-youtube",
+      "title": "长视频脚本",
+      "description": "写 6 到 25 分钟长视频的提纲和脚本，或诊断观众中途流失的原因，适用于 B 站、YouTube 等横屏长视频。引用自 Muhammad Yasin 的开源技能 long-form-youtube。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "642d687551c97106ee19d18d2e6403ddf8e03a95d99e946c8ecd7ced73fd582f"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "933c6e7dd1efbfe5ad497385d85693451b9577de9cda84090addba1c168d5aa2"
+        },
+        {
+          "path": "patterns.md",
+          "sha256": "7b43a96ab4be7258023bf549350a5b1b7d10565a8afbabf473f50929cd165611"
         }
       ]
     },
@@ -96,6 +232,23 @@
       ]
     },
     {
+      "name": "storytelling",
+      "id": "builtin-storytelling",
+      "title": "口播讲故事",
+      "description": "写或检查口播、叙事类内容的正文，让看完开头的人一直看到结尾。写短视频口播稿、视频脚本、故事型帖子时使用。引用自 Artem Novitckii 的开源技能 storytelling。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "36023759c45d475f01745b2e3f245503ee944e1f368f1078590dd7105629ce49"
+        }
+      ]
+    },
+    {
       "name": "title-ideas",
       "id": "builtin-titles",
       "title": "拟几个标题",
@@ -105,6 +258,44 @@
         {
           "path": "SKILL.md",
           "sha256": "43fc228e36da270bc52be878eca087276d62d783aef3daa7520cc220323b2c53"
+        }
+      ]
+    },
+    {
+      "name": "titles-and-thumbnails",
+      "id": "builtin-titles-and-thumbnails",
+      "title": "视频标题和封面",
+      "description": "成对设计视频的标题和封面构思，或诊断点击率低的原因。只出文字方案，不生成图片。引用自 Muhammad Yasin 的开源技能 titles-and-thumbnails。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "642d687551c97106ee19d18d2e6403ddf8e03a95d99e946c8ecd7ced73fd582f"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9d0f5f9ba2353f1372ece720941b5b5717e2854af5ffdbb058a74a53f1e2def5"
+        },
+        {
+          "path": "patterns.md",
+          "sha256": "06fd20056dd9a46beac4416194fb6bccb483a6ed5c31bf1e2b594456dc453e5d"
+        }
+      ]
+    },
+    {
+      "name": "viral-hooks",
+      "id": "builtin-viral-hooks",
+      "title": "开头钩子",
+      "description": "写或检查内容的开头：短视频前两秒、图文第一屏、文章第一段、邮件标题。开头平淡、不知所云、留不住人时使用。引用自 Artem Novitckii 的开源技能 viral-hooks。",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "fb285cbca886d740e4e9193f75245b80755107efd6f112a53df1b7dd6e9e0278"
         }
       ]
     }
