@@ -80,3 +80,171 @@ skills/anti-vibe-writing/references/scenario-presets.md
   note in Chinese was added in front of the original SKILL.md text. It names the source and
   explains how the skill is used in Mory·茉莉. Other skills, scripts and files of the original
   repository are not included.
+
+skills/cover-image/SKILL.md
+  An adaptation written for Mory·茉莉, based on the baoyu-cover-image skill from
+  https://github.com/JimLiu/baoyu-skills at commit bf1ff076e25f. Copyright (c) 2026 Jim Liu.
+  Changes: the workflow was rewritten in Chinese to call Mory·茉莉's own tools. Preference
+  files, prompt files, command-line options and external image backends were removed.
+skills/cover-image/references/auto-selection.md
+skills/cover-image/references/compatibility.md
+skills/cover-image/references/dimensions/font.md
+skills/cover-image/references/dimensions/mood.md
+skills/cover-image/references/dimensions/text.md
+skills/cover-image/references/palettes/cool.md
+skills/cover-image/references/palettes/dark.md
+skills/cover-image/references/palettes/duotone.md
+skills/cover-image/references/palettes/earth.md
+skills/cover-image/references/palettes/elegant.md
+skills/cover-image/references/palettes/macaron.md
+skills/cover-image/references/palettes/mono.md
+skills/cover-image/references/palettes/pastel.md
+skills/cover-image/references/palettes/retro.md
+skills/cover-image/references/palettes/vivid.md
+skills/cover-image/references/palettes/warm.md
+skills/cover-image/references/renderings/chalk.md
+skills/cover-image/references/renderings/digital.md
+skills/cover-image/references/renderings/flat-vector.md
+skills/cover-image/references/renderings/hand-drawn.md
+skills/cover-image/references/renderings/painterly.md
+skills/cover-image/references/renderings/pixel.md
+skills/cover-image/references/renderings/screen-print.md
+skills/cover-image/references/style-presets.md
+skills/cover-image/references/types.md
+skills/cover-image/references/visual-elements.md
+  Unmodified reference files of the baoyu-cover-image skill, same source and copyright. The config,
+  workflow and backend files of the original skill are not included.
+
+skills/article-illustrator/SKILL.md
+  An adaptation written for Mory·茉莉, based on the baoyu-article-illustrator skill from
+  https://github.com/JimLiu/baoyu-skills at commit bf1ff076e25f. Copyright (c) 2026 Jim Liu.
+  Changes: the workflow was rewritten in Chinese to call Mory·茉莉's own tools. Preference
+  files, prompt files, command-line options and external image backends were removed.
+skills/article-illustrator/references/palettes/macaron.md
+skills/article-illustrator/references/palettes/mono-ink.md
+skills/article-illustrator/references/palettes/neon.md
+skills/article-illustrator/references/palettes/warm.md
+skills/article-illustrator/references/prompt-construction.md
+skills/article-illustrator/references/style-presets.md
+skills/article-illustrator/references/styles/blueprint.md
+skills/article-illustrator/references/styles/chalkboard.md
+skills/article-illustrator/references/styles/editorial.md
+skills/article-illustrator/references/styles/elegant.md
+skills/article-illustrator/references/styles/fantasy-animation.md
+skills/article-illustrator/references/styles/flat-doodle.md
+skills/article-illustrator/references/styles/flat.md
+skills/article-illustrator/references/styles/ink-notes.md
+skills/article-illustrator/references/styles/intuition-machine.md
+skills/article-illustrator/references/styles/minimal.md
+skills/article-illustrator/references/styles/nature.md
+skills/article-illustrator/references/styles/notion.md
+skills/article-illustrator/references/styles/pixel-art.md
+skills/article-illustrator/references/styles/playful.md
+skills/article-illustrator/references/styles/retro.md
+skills/article-illustrator/references/styles/scientific.md
+skills/article-illustrator/references/styles/screen-print.md
+skills/article-illustrator/references/styles/sketch-notes.md
+skills/article-illustrator/references/styles/sketch.md
+skills/article-illustrator/references/styles/vector-illustration.md
+skills/article-illustrator/references/styles/vintage.md
+skills/article-illustrator/references/styles/warm.md
+skills/article-illustrator/references/styles/watercolor.md
+skills/article-illustrator/references/styles.md
+  Unmodified reference files of the baoyu-article-illustrator skill, same source and copyright. The config,
+  workflow and backend files of the original skill are not included.
+
+skills/infographic/SKILL.md
+  An adaptation written for Mory·茉莉, based on the baoyu-infographic skill from
+  https://github.com/JimLiu/baoyu-skills at commit bf1ff076e25f. Copyright (c) 2026 Jim Liu.
+  Changes: the workflow was rewritten in Chinese to call Mory·茉莉's own tools. Preference
+  files, prompt files, command-line options and external image backends were removed.
+skills/infographic/references/analysis-framework.md
+skills/infographic/references/layouts/bento-grid.md
+skills/infographic/references/layouts/binary-comparison.md
+skills/infographic/references/layouts/bridge.md
+skills/infographic/references/layouts/circular-flow.md
+skills/infographic/references/layouts/comic-strip.md
+skills/infographic/references/layouts/comparison-matrix.md
+skills/infographic/references/layouts/dashboard.md
+skills/infographic/references/layouts/dense-modules.md
+skills/infographic/references/layouts/funnel.md
+skills/infographic/references/layouts/hierarchical-layers.md
+skills/infographic/references/layouts/hub-spoke.md
+skills/infographic/references/layouts/iceberg.md
+skills/infographic/references/layouts/isometric-map.md
+skills/infographic/references/layouts/jigsaw.md
+skills/infographic/references/layouts/linear-progression.md
+skills/infographic/references/layouts/periodic-table.md
+skills/infographic/references/layouts/story-mountain.md
+skills/infographic/references/layouts/structural-breakdown.md
+skills/infographic/references/layouts/tree-branching.md
+skills/infographic/references/layouts/venn-diagram.md
+skills/infographic/references/layouts/winding-roadmap.md
+skills/infographic/references/structured-content-template.md
+skills/infographic/references/styles/aged-academia.md
+skills/infographic/references/styles/bold-graphic.md
+skills/infographic/references/styles/chalkboard.md
+skills/infographic/references/styles/claymation.md
+skills/infographic/references/styles/corporate-memphis.md
+skills/infographic/references/styles/craft-handmade.md
+skills/infographic/references/styles/cyberpunk-neon.md
+skills/infographic/references/styles/hand-drawn-edu.md
+skills/infographic/references/styles/ikea-manual.md
+skills/infographic/references/styles/kawaii.md
+skills/infographic/references/styles/knolling.md
+skills/infographic/references/styles/morandi-journal.md
+skills/infographic/references/styles/origami.md
+skills/infographic/references/styles/pixel-art.md
+skills/infographic/references/styles/pop-laboratory.md
+skills/infographic/references/styles/retro-pop-grid.md
+skills/infographic/references/styles/retro-popup-pop.md
+skills/infographic/references/styles/storybook-watercolor.md
+skills/infographic/references/styles/subway-map.md
+skills/infographic/references/styles/technical-schematic.md
+skills/infographic/references/styles/ui-wireframe.md
+  Unmodified reference files of the baoyu-infographic skill, same source and copyright. The config,
+  workflow and backend files of the original skill are not included, and neither is the
+  lego-brick style.
+
+skills/xhs-images/SKILL.md
+  An adaptation written for Mory·茉莉, based on the baoyu-xhs-images skill from
+  https://github.com/JimLiu/baoyu-skills at commit bf1ff076e25f. Copyright (c) 2026 Jim Liu.
+  Changes: the workflow was rewritten in Chinese to call Mory·茉莉's own tools. Preference
+  files, prompt files, command-line options and external image backends were removed.
+skills/xhs-images/references/elements/canvas.md
+skills/xhs-images/references/elements/decorations.md
+skills/xhs-images/references/elements/image-effects.md
+skills/xhs-images/references/elements/typography.md
+skills/xhs-images/references/palettes/macaron.md
+skills/xhs-images/references/palettes/neon.md
+skills/xhs-images/references/palettes/warm.md
+skills/xhs-images/references/presets/bold.md
+skills/xhs-images/references/presets/chalkboard.md
+skills/xhs-images/references/presets/cute.md
+skills/xhs-images/references/presets/fresh.md
+skills/xhs-images/references/presets/minimal.md
+skills/xhs-images/references/presets/notion.md
+skills/xhs-images/references/presets/pop.md
+skills/xhs-images/references/presets/retro.md
+skills/xhs-images/references/presets/screen-print.md
+skills/xhs-images/references/presets/sketch-notes.md
+skills/xhs-images/references/presets/study-notes.md
+skills/xhs-images/references/presets/warm.md
+skills/xhs-images/references/style-layout-matrix.md
+skills/xhs-images/references/style-presets.md
+skills/xhs-images/references/workflows/analysis-framework.md
+skills/xhs-images/references/workflows/outline-template.md
+  Unmodified reference files of the baoyu-xhs-images skill, same source and copyright. The config,
+  workflow and backend files of the original skill are not included.
+
+skills/copywriting/SKILL.md
+skills/copywriting/references/ai-tells.md
+skills/copywriting/references/copy-frameworks.md
+skills/copywriting/references/natural-transitions.md
+  Contain the unmodified instructions and reference files of the copywriting
+  skill from https://github.com/coreyhaines31/marketingskills at commit 90606af73c08.
+  Copyright (c) 2025 Corey Haines.
+  Changes: the front matter (name, description, metadata) was rewritten for Mory·茉莉, and a
+  note in Chinese was added in front of the original SKILL.md text. It names the source and
+  explains how the skill is used in Mory·茉莉. The evals and other skills of the original
+  repository are not included.
