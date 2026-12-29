@@ -28,9 +28,11 @@
 | 系统 | 安装包 |
 |---|---|
 | Windows 10 / 11（64 位） | 在[最新版本](https://github.com/weiyongw/mory-skills/releases/latest)里下载 `.exe` |
-| macOS | 正在准备 |
+| macOS，Apple 芯片（M1 及以后） | 在[最新版本](https://github.com/weiyongw/mory-skills/releases/latest)里下载 `mac-arm64.dmg` |
+| macOS，Intel 芯片 | 在[最新版本](https://github.com/weiyongw/mory-skills/releases/latest)里下载 `mac-x64.dmg` |
 
-- **安装**：运行 `.exe`。出现「Windows 已保护你的电脑」时，点「更多信息」，再点「仍要运行」。
+- **在 Windows 上安装**：运行 `.exe`。出现「Windows 已保护你的电脑」时，点「更多信息」，再点「仍要运行」。
+- **在 macOS 上安装**：打开 `.dmg`，把 Mory 拖进「应用程序」。第一次打开时如果提示「无法验证开发者」或「已损坏」，在「终端」运行 `xattr -dr com.apple.quarantine /Applications/Mory.app`，再打开。安装包还没有 Apple 的开发者签名。
 - **登录**：应用免费，第一次打开时用唯庸学习站的账号登录。
 - **更新**：有新版本时，Mory 窗口右上角会出现「更新」按钮，点「下载并安装」。文稿、设置和登录状态都会保留。
 
